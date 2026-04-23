@@ -1,4 +1,4 @@
-<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/22108f85-784b-4940-8efe-04d35c3722e2" />
+<img width="973" height="720" alt="image" src="https://github.com/user-attachments/assets/52ea27e1-0f14-4d7e-b348-3668e9c374b6" />
 
 ## 핵심 개념 정리
 
