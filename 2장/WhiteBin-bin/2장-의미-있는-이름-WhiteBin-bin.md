@@ -1,3 +1,5 @@
+<img width="1400" height="1009" alt="image" src="https://github.com/user-attachments/assets/8598e879-a434-4d4a-b5ab-1407fd6cc8f1" />
+
 ## 핵심 개념 정리
 
 ### 의미 있는 이름
