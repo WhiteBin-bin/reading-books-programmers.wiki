@@ -3,7 +3,6 @@
 
 * [[:book: Clean Code |Clean Code]]<br>
 
----
 
 ### 🖊️ 정리 - WhiteBin-bin
 <details>
