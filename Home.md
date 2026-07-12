@@ -59,5 +59,5 @@ Clean Code
 
 | 도서명 | 상태 |
 |--------|------|
-| [[Clean Code]] | 완료 |
+| [[CleanCode]] | 완료 |
 | [[이것이 Spring AI다]]| 진행 중 |
