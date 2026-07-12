@@ -1,53 +1,49 @@
+### 🏠 시작
+
+- [[Home]]
+
 ### 📚 도서
 
+- [[Clean Code]]
+- [[이것이 Spring AI다]]
 
-* [[:book: Clean Code |Clean Code]]<br>
-
-
-### 🖊️ 정리 - WhiteBin-bin
 <details>
-    <summary>📄 Clean Code</summary>
+<summary><strong>📘 Clean Code</strong></summary>
 
-* [[1장 깨끗한 코드-WhiteBin-bin |1장 깨끗한 코드-WhiteBin-bin]]<br>
-* [[2장 의미 있는 이름-WhiteBin-bin |2장 의미 있는 이름-WhiteBin-bin]]<br>
-* [[3장 함수-WhiteBin-bin |3장 함수-WhiteBin-bin]]<br>
-* [[4장 주석-WhiteBin-bin |4장 주석-WhiteBin-bin]]<br>
-* [[5장 형식 맞추기-WhiteBin-bin |5장 형식 맞추기-WhiteBin-bin]]<br>
-* [[6장 객체와 자료 구조-WhiteBin-bin |6장 객체와 자료 구조-WhiteBin-bin]]<br>
-* [[7장 오류 처리-WhiteBin-bin |7장 오류 처리-WhiteBin-bin]]<br>
-* [[8장 경계-WhiteBin-bin |8장 경계-WhiteBin-bin]]<br>
-* [[9장 단위 테스트-WhiteBin-bin |9장 단위 테스트-WhiteBin-bin]]<br>
-* [[10장 클래스-WhiteBin-bin |10장 클래스-WhiteBin-bin]]<br>
-* [[11장 시스템-WhiteBin-bin |11장 시스템-WhiteBin-bin]]<br>
-* [[12장 창발성-WhiteBin-bin |12장 창발성-WhiteBin-bin]]<br>
-* [[13장 동시성-WhiteBin-bin |13장 동시성-WhiteBin-bin]]<br>
-* [[14장 점진적인 개선-WhiteBin-bin |14장 점진적인 개선-WhiteBin-bin]]<br>
-* [[15장 JUnit 들여다보기-WhiteBin-bin |15장 JUnit 들여다보기-WhiteBin-bin]]<br>
-* [[16장 SerialDate 리팩토링-WhiteBin-bin |16장 SerialDate 리팩토링-WhiteBin-bin]]<br>
-* [[17장 냄새와 휴리스틱-WhiteBin-bin |17장 냄새와 휴리스틱-WhiteBin-bin]]<br>
+- [[1장 깨끗한 코드]]
+- [[2장 의미 있는 이름]]
+- [[3장 함수]]
+- [[4장 주석]]
+- [[5장 형식 맞추기]]
+- [[6장 객체와 자료 구조]]
+- [[7장 오류 처리]]
+- [[8장 경계]]
+- [[9장 단위 테스트]]
+- [[10장 클래스]]
+- [[11장 시스템]]
+- [[12장 창발성]]
+- [[13장 동시성]]
+- [[14장 점진적인 개선]]
+- [[15장 JUnit 들여다보기]]
+- [[16장 SerialDate 리팩토링]]
+- [[17장 냄새와 휴리스틱]]
 
 </details>
 
-### 🖊️ 정리 - saranghein
 <details>
-    <summary>📄 Clean Code</summary>
+<summary><strong>🤖 이것이 Spring AI다</strong></summary>
 
-* [[1장 깨끗한 코드-saranghein |1장 깨끗한 코드-saranghein]]<br>
-* [[2장 의미 있는 이름-saranghein |2장 의미 있는 이름-saranghein]]<br>
-* [[3장 함수-saranghein |3장 함수-saranghein]]<br>
-* [[4장 주석-saranghein |4장 주석-saranghein]]<br>
-* [[5장 형식 맞추기-saranghein |5장 형식 맞추기-saranghein]]<br>
-* [[6장 객체와 자료 구조-saranghein |6장 객체와 자료 구조-saranghein]]<br>
-* [[7장 오류 처리-saranghein |7장 오류 처리-saranghein]]<br>
-* [[8장 경계-saranghein |8장 경계-saranghein]]<br>
-* [[9장 단위 테스트-saranghein |9장 단위 테스트-saranghein]]<br>
-* [[10장 클래스-saranghein |10장 클래스-saranghein]]<br>
-* [[11장 시스템-saranghein |11장 시스템-saranghein]]<br>
-* [[12장 창발성-saranghein |12장 창발성-saranghein]]<br>
-* [[13장 동시성-saranghein |13장 동시성-saranghein]]<br>
-* [[14장 점진적인 개선-saranghein |14장 점진적인 개선-saranghein]]<br>
-* [[15장 JUnit 들여다보기-saranghein |15장 JUnit 들여다보기-saranghein]]<br>
-* [[16장 SerialDate 리팩토링-saranghein |16장 SerialDate 리팩토링-saranghein]]<br>
-* [[17장 냄새와 휴리스틱-saranghein |17장 냄새와 휴리스틱-saranghein]]<br>
+- [[1장 Spring AI 시작]]
+- [[2장 텍스트 대화]]
+- [[3장 프롬프트 엔지니어링]]
+- [[4장 구조화된 출력]]
+- [[5장 음성 대화]]
+- [[6장 비전 및 이미지 생성]]
+- [[7장 모델 전·후처리 어드바이저]]
+- [[8장 임베딩과 벡터 저장소]]
+- [[9장 대화 기억]]
+- [[10장 문서 검색 기반 답변, RAG]]
+- [[11장 도구 호출]]
+- [[12장 MCP, 외부 도구]]
 
 </details>
